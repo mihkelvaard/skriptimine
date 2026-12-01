@@ -1,7 +1,8 @@
 #!/bin/bash
 
-echo "Sisesta arv: "
-read arv
+#echo "Sisesta arv: "
+#read arv
+for (( arv=1; arv<=20; arv++ )); do
 
 if [ $arv -eq 0 -o $arv -eq 1 ]; then
        echo "$arv - ei ole algarv"
@@ -19,3 +20,4 @@ else
                echo "$arv - ei ole algarv"
        fi
 fi
+done
