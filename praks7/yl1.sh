@@ -1,8 +1,13 @@
 #!/bin/bash
 
-for (( i=1; i<= 5; i++ ))
+echo "Sisesta ridade arv: "
+read rida
+echo "Sisesta tärnide arv: "
+read arv
+
+for (( i=1; i<=rida; i++))
 do
-    for (( j=1; j<=5; j++ ))
+    for (( j=1; j<=arv; j++ ))
     do
             echo -n "*"
     done
